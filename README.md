@@ -14,7 +14,6 @@ and Computing course.
 - Name: Betlhem Asamnew
 - ID: ETS -0297/18
 - Course: Introduction to Software Engineering
-- University: KUA University
 ## What I Learned
 
 - How to configure Git.
