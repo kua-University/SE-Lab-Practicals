@@ -15,3 +15,10 @@ and Computing course.
 - ID: ETS -0297/18
 - Course: Introduction to Software Engineering
 - University: KUA University
+## What I Learned
+
+- How to configure Git.
+- How to create a repository.
+- How to stage and commit changes.
+- How to push changes to GitHub.
+- How to create and work with branches.
